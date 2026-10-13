@@ -18,10 +18,10 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/1amageek/CircuiteFoundation.git", revision: "ae88104c556f5802819713ed741f5b2fffffc2d9"),
         .package(url: "https://github.com/1amageek/DesignDatabase.git", revision: "11df4ff7d905d642b5935defb3bc1fbcfefda038"),
-        .package(url: "https://github.com/1amageek/DFTEngine.git", revision: "9df3c2e54fe5541b5e414037588db65832966241"),
-        .package(url: "https://github.com/1amageek/LogicDesignDatabaseIntegration.git", revision: "4a9163df286aa9c6271a86751401a3b21c7af8b8"),
+        .package(url: "https://github.com/1amageek/DFTEngine.git", revision: "3b3fbe6aff178fdbf0202fc0d6f551d4bbb95f08"),
+        .package(url: "https://github.com/1amageek/LogicDesignDatabaseIntegration.git", revision: "b10dbfd9386109f00725abf559d3455bb00909d1"),
         .package(url: "https://github.com/1amageek/StandardCellLibraryDesignDatabaseIntegration.git", revision: "186e85e7e6bf05da0aba81f19e0b7ae40bcf51ef"),
-        .package(url: "https://github.com/1amageek/TimingDesignDatabaseIntegration.git", revision: "09a2f870e526be4881bb490c686f09bdbcbd4dc4"),
+        .package(url: "https://github.com/1amageek/TimingDesignDatabaseIntegration.git", revision: "c74b84fdce2c7002eb93558243de1bb6d874a02c"),
         .package(url: "https://github.com/1amageek/database-kit.git", exact: "26.0809.4"),
         .package(url: "https://github.com/1amageek/database-types.git", exact: "26.0730.0"),
         .package(
