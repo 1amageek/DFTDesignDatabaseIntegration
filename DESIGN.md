@@ -60,3 +60,7 @@ Transitive revisions must agree with the composing Xcircuite graph without overr
 This dependency change preserves this package's domain implementation; lower
 behavioral evidence and host identity/provenance tests establish the consumed
 contract, not process qualification or unexecuted domain test coverage.
+
+## Actual-Cell Host Contract Adoption
+
+Exact current logic, DFT and timing integration revisions compose the retained canonical schema. This dependency adoption does not upgrade stored scan state into functional proof. Xcircuite verifies the composed host path.
