@@ -12,21 +12,20 @@ public struct DFTDesignDatabaseSnapshotReader: Sendable {
         budget: DFTDatabaseReadBudget
     ) async throws -> DFTSnapshotState {
         let facetID = try DFTDatabaseFacet.design.designFacetID
-        guard let root = snapshot.facetRoots.first(where: { $0.facetID == facetID })?.digest else {
-            return DFTSnapshotState(dft: nil, invalidation: nil)
-        }
         guard let runtimeSnapshot = snapshot as? DesignDatabaseRuntimeSnapshot else {
             throw DFTDatabaseReadError.unsupportedSnapshotImplementation
         }
-        let state = try await runtimeSnapshot.withRuntimeReads(
+        let state: DFTDatabaseState? = try await runtimeSnapshot.withRuntimeReads(
             maximumReadCount: try budget.runtimeReadCount
         ) { reads in
-            try await DFTDatabaseRuntimeStateReader().read(
+            guard let root = snapshot.facetRoots.first(where: { $0.facetID == facetID })?.digest else { return nil }
+            return try await DFTDatabaseRuntimeStateReader().read(
                 expectedRoot: root,
                 from: reads,
                 budget: budget
             )
         }
+        guard let state else { return DFTSnapshotState(dft: nil, invalidation: nil) }
         return DFTSnapshotState(
             dft: state,
             invalidation: try invalidation(for: state, in: snapshot)

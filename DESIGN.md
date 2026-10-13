@@ -4,7 +4,8 @@
 
 Host-only package composing canonical DFT state with exact source facet bindings.
 Parent: [LSI](../DESIGN.md). Existing schema and runtime-adapter targets retain
-their public responsibilities; this adoption changes dependency identity.
+their public responsibilities. Children: [Schema](Sources/DFTDesignDatabaseSchema/DESIGN.md),
+[Runtime](Sources/DFTDesignDatabaseRuntimeAdapter/DESIGN.md).
 
 ## Responsibilities and Boundaries
 
@@ -35,8 +36,8 @@ Source bindings retain one exact base revision and exact facet roots.
 shared with Xcircuite. Adopted TimingEngine contracts include
 [TimingCore strict source characterization](../TimingEngine/Sources/TimingCore/DESIGN.md).
 Domain semantics remain owned by those dependencies; this package preserves its
-schema and runtime-adapter source bytes without asserting that transitive
-dependency source or behavior is unchanged.
+canonical schema meanings while the [Runtime owner](Sources/DFTDesignDatabaseRuntimeAdapter/DESIGN.md)
+defines bounded reads. Lower dependency behavior remains owned by its own design.
 
 ## Verification and Change Impact
 
