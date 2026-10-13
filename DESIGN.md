@@ -65,3 +65,14 @@ contract, not process qualification or unexecuted domain test coverage.
 ## Actual-Cell Host Contract Adoption
 
 Exact current logic, DFT and timing integration revisions compose the retained canonical schema. This dependency adoption does not upgrade stored scan state into functional proof. Xcircuite verifies the composed host path.
+
+## Final Dependency Floor Compatibility
+
+[Package.swift](Package.swift) owns the final exact lower dependency selectors.
+Canonical DFT and database source contracts remain unchanged. The existing public
+SQLite `exactDependenciesPublicationAndBoundedReadLifecycle` method composes five
+lower contributions and verifies exact source-root/revision correspondence,
+optional Timing absence/presence, explicit invalidation, bounded live reads,
+retained exact reopening and authorization. Existing schema/reader evidence remains
+valid. This adoption changes no model, codec, facet or DFT/STA law; stored plans
+and import status do not grant scan, ATPG, BIST or coverage execution proof.
