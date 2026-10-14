@@ -76,3 +76,10 @@ optional Timing absence/presence, explicit invalidation, bounded live reads,
 retained exact reopening and authorization. Existing schema/reader evidence remains
 valid. This adoption changes no model, codec, facet or DFT/STA law; stored plans
 and import status do not grant scan, ATPG, BIST or coverage execution proof.
+
+The exact Logic and Timing database integration selectors now consume the lower
+LogicEngine closure after retirement of its legacy logical representation and
+CLI. Current LogicIR RTL/gate models and this package's schema, reader and source
+bindings remain unchanged. The same public SQLite method verifies caller
+compatibility with optional Timing absent and present; existing domain proofs
+retain their original scope and are not expanded by this dependency adoption.
