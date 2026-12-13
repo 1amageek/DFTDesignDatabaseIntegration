@@ -15,7 +15,7 @@ persistent identity, storage and publication. Stored state is not functional pro
 |---|---|---|---|---|
 | [Package](../../DESIGN.md) | parent | Host integration | Composes modules | No portable dependency reversal |
 | [Runtime](../DFTDesignDatabaseRuntimeAdapter/DESIGN.md) | used by | Codec/pages/plans | Publishes canonical state | Preserve exact roots |
-| [DFTCore](../../../DFTEngine/Sources/DFTCore/DESIGN.md) | depends on | Canonical validator and result values | Owns DFT meanings | No coverage/pattern proof from data |
+| [DFTCore](../../../../Products/DFTEngine/DESIGN.md) | depends on | Canonical validator and result values | Owns DFT meanings | No coverage/pattern proof from data |
 | [Logic](../../../LogicDesignDatabaseIntegration/Sources/LogicDesignDatabaseSchema/DESIGN.md) | depends on | Exact gate binding | Logical source | Draft facet is not actual-cell proof |
 | [Library](../../../StandardCellLibraryDesignDatabaseIntegration/Sources/StandardCellLibraryDesignDatabaseSchema/DESIGN.md) | depends on | Exact library binding | Cell source | Lower owns PDK compatibility |
 | [Timing](../../../TimingDesignDatabaseIntegration/Sources/TimingDesignDatabaseSchema/DESIGN.md) | depends on | Optional exact timing binding | Timing source | Persisted data is not STA qualification |
