@@ -1,15 +1,18 @@
 # DFTDesignDatabaseIntegration
 
-Host-only persistence integration for scan, ATPG, BIST, and source/evidence bindings.
+Host-only DesignDatabase integration for scan, ATPG/BIST design state, and exact
+source bindings.
 
-| Product | Responsibility |
+## Responsibility
+
+| This package owns | This package does not own |
 |---|---|
-| `DFTDesignDatabaseSchema` | Canonical DFT state, exact source bindings, validation, and paging |
-| `DFTDesignDatabaseRuntimeAdapter` | Candidate plan compilation and bounded exact-snapshot reads |
+| `DFTDesignDatabaseSchema`: canonical DFT state, validation, source bindings, and paging | Scan insertion, ATPG, BIST, or coverage algorithms |
+| `DFTDesignDatabaseRuntimeAdapter`: exact-base plan compilation and bounded snapshots | Workspace/provider composition |
+| Exact RTL, gate, standard-cell, and timing binding admission | Raw execution, proof, or oracle evidence |
+| Stale-binding rejection before candidate publication | Approval, promotion, or release policy |
 
-ATPG execution, coverage, and proof results remain evidence. Canonical state is admitted
-only when its RTL, gate, standard-cell, and timing dependencies match the exact selected
-roots.
+ATPG, coverage, and proof results remain exact-revision evidence.
 
 ## Verification
 
