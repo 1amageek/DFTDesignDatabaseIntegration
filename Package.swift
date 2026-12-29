@@ -18,7 +18,7 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/1amageek/CircuiteFoundation.git", exact: "26.1021.1"),
         .package(url: "https://github.com/1amageek/DesignDatabase.git", revision: "de202c729d1a1eb2d3aa6a3e2bbe1a12913eb058"),
-        .package(url: "https://github.com/1amageek/DFTEngine.git", revision: "e39a145bee322eda2aeddb32b05aa3d5a8ff9126"),
+        .package(url: "https://github.com/1amageek/DFTEngine.git", revision: "d1100bb52cb55dbe9c3b1cf26b6a574ed47fe770"),
         .package(url: "https://github.com/1amageek/LogicDesignDatabaseIntegration.git", revision: "22d9b0c4943fbe317f2104af6f75d1becbb9e8a2"),
         .package(url: "https://github.com/1amageek/StandardCellLibraryDesignDatabaseIntegration.git", revision: "f29eff167ed47821c831f3f9f02f481bdf6440e0"),
         .package(url: "https://github.com/1amageek/TimingDesignDatabaseIntegration.git", revision: "1529df2535922d2bd39dba7d3942133dfbb74562"),
