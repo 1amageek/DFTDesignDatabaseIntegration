@@ -21,7 +21,7 @@ let package = Package(
         .package(url: "https://github.com/1amageek/DFTEngine.git", revision: "db7e2a69a1bec9aad5d92f1c329c0cd35a4759b8"),
         .package(url: "https://github.com/1amageek/LogicDesignDatabaseIntegration.git", revision: "5d4d847d8885c7953997cc93933a0c42886ca78d"),
         .package(url: "https://github.com/1amageek/StandardCellLibraryDesignDatabaseIntegration.git", revision: "e4377985403478c3b304f019976055ca191c2086"),
-        .package(url: "https://github.com/1amageek/TimingDesignDatabaseIntegration.git", revision: "e761884e5f53aabc7b51de60eadacc7db137c508"),
+        .package(url: "https://github.com/1amageek/TimingDesignDatabaseIntegration.git", revision: "d07870903aa8b9ba0b63d324d501895d29e4eacf"),
         .package(url: "https://github.com/1amageek/LogicDesign.git", revision: "2fa6809f5ae3228a87013299cc82f0964b440ce0"),
         .package(url: "https://github.com/1amageek/PDKDesignDatabaseIntegration.git", revision: "388b136582110ee17a581c1a6fe6a5e048d022e7"),
         .package(url: "https://github.com/1amageek/PDKKit.git", revision: "8879f07079057e24e9e8521ed2c706ccedd877f8"),
